@@ -63,12 +63,12 @@ I design and run the backend that keeps freight moving at scale. I lead the back
 - Background in **Artificial Intelligence** (postgrad, PUC Minas) feeding into route and logistics work.
 - Open to senior backend / tech-lead conversations.
 
-### GitHub stats
+<!-- ### GitHub stats
 
 <p>
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=herickc&show_icons=true&hide_border=true&bg_color=0F141B&title_color=F0A93B&icon_color=57C9B0&text_color=AEB8C6" alt="stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=herickc&layout=compact&hide_border=true&bg_color=0F141B&title_color=F0A93B&text_color=AEB8C6" alt="top languages" />
-</p>
+</p> -->
 
 ### Reach me
 
